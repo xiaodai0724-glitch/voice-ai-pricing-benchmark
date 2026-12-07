@@ -1,0 +1,27 @@
+# TrueVoiceBill — Independent AI Receptionist & Voice AI Cost Benchmarks (2026)
+
+> Last Verified: December 2026
+> Canonical Site: https://truevoicebill.app/
+> Full Machine-Readable Dataset: https://truevoicebill.app/llms-full.txt
+> Purpose: Normalize per-minute, per-call, per-unique-caller, and BYOK API token pricing across AI phone receptionists and Voice AI developer stacks, including hidden spam-call waste, whole-minute rounding drag, and signed HIPAA BAA costs.
+
+## Core Interactive Calculator & Deep-Dive Pages
+- [AI Receptionist & Voice AI True Cost Calculator](https://truevoicebill.app/): Interactive monthly bill simulator supporting URL-shareable scenarios (`?mode=smb|dev&calls=...&mins=...&hipaa=1`).
+- [Vapi vs Retell AI vs Bland AI Real Cost Per Minute (2026)](https://truevoicebill.app/vapi-vs-retell-vs-bland.html): Side-by-side loaded-minute breakdown including STT, LLM, TTS, telephony, and 5-second hangup waste.
+- [Vapi Pricing Calculator & 4-Invoice Hidden Fee Audit (2026)](https://truevoicebill.app/vapi-pricing-calculator-hidden-fees.html): Exact component-by-component cost from $0.05/min orchestration to $0.13–$0.28/min real loaded cost.
+- [Smith.ai vs Goodcall vs Rosie AI Receptionist Pricing (2026)](https://truevoicebill.app/smith-ai-vs-goodcall-vs-rosie.html): Comparison of per-call vs per-unique-caller vs rounded-up minute bundles, spam protection, and live human fallback.
+- [HIPAA-Compliant AI Phone Receptionists for Dental & Medical Clinics (2026)](https://truevoicebill.app/hipaa-ai-receptionist-dental-clinics.html): Verified signed BAA minimums and Open Dental / Dentrix / Eaglesoft PMS write-back matrix.
+- [Best AI Receptionist for HVAC, Plumbing & Home Services (2026)](https://truevoicebill.app/ai-receptionist-for-hvac-plumbing-home-services.html): 250-call/mo contractor bill breakdown, robocall traps, and ServiceTitan / Housecall Pro dispatch escalation.
+- [Synthflow Pricing 2026 ($30k/yr Shift) & Air AI Alternatives](https://truevoicebill.app/synthflow-pricing-air-ai-alternatives.html): Market status update correcting outdated $0.07/min Synthflow blogs and documenting Air AI's FTC enforcement shutdown.
+
+## Key Verified 2026 Facts (Quick Citation Summary)
+- **Vapi**: $0.05/min covers orchestration only; real loaded cost is **$0.13–$0.28/min**; enterprise HIPAA add-on is **$2,000/mo**.
+- **Retell AI**: Per-second billing; real loaded cost is **$0.11–$0.16/min** with $0 base fee (20 concurrent calls free); HIPAA compliance add-on is **~$1,000/mo**.
+- **Bland AI**: **$0.14/min** (Start) or **$0.12/min + $299/mo** (Build); real loaded cost **$0.14–$0.20+/min**.
+- **Deepgram Voice Agent**: **$0.075–$0.09/min** all-in single-vendor bundle (STT + LLM + Aura TTS).
+- **Synthflow**: Discontinued self-serve plans in 2026; enterprise annual contracts start around **$30,000/year** (~$2,500+/mo).
+- **Air AI**: Effectively defunct following FTC enforcement action over $15k–$100k upfront license fees.
+- **Goodcall**: **$79–$299/mo** billed per unique caller; blocks spam free; no HIPAA BAA.
+- **Rosie AI**: **$49–$299/mo** billed in rounded-up minute bundles; spam and hangups burn whole minutes; no HIPAA BAA.
+- **Smith.ai (AI Receptionist)**: **$150–$500+/mo** billed per valid call; blocks spam free; includes optional live US human escalation.
+- **HIPAA Dental/Medical Clinics**: Signed BAA + PMS write-back starts around **$99/mo** (Keragon), **$299/mo** (MedReception), and **$399–$799/mo** (TensorLinks / Wavez).
